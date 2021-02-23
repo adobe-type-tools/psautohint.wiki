@@ -6,9 +6,9 @@
 ### Push (branch or pull request)
 |  |MacOS (Catalina)|Windows (Server 2019)|Linux (Ubuntu 18.04)|
 |-:| :------------: | :-----------------: | :----------------: |
-|**static analysis** _<br/>py36<br/>py37<br/>py38_|<br/><br/><br/>✅|<br/><br/><br/>✅|<br/>✅<br/>✅<br/>✅|
-|**test suite** _<br/>py36<br/>py37<br/>py38_     |<br/><br/><br/>✅|<br/><br/><br/>✅|<br/>✅<br/>✅<br/>✅|
-|**coverage** _<br/>py36<br/>py37<br/>py38_       |<br/><br/><br/>✅|<br/><br/><br/>✅|<br/>✅<br/>✅<br/>✅|
+|**static analysis** _<br/>py36<br/>py37<br/>py38<br/>py39_|<br/><br/><br/><br/>✅|<br/><br/><br/><br/>✅|<br/>✅<br/>✅<br/>✅<br/>✅|
+|**test suite** _<br/>py36<br/>py37<br/>py38<br/>py39_     |<br/><br/><br/><br/>✅|<br/><br/><br/><br/>✅|<br/>✅<br/>✅<br/>✅<br/>✅|
+|**coverage** _<br/>py36<br/>py37<br/>py38<br/>py39_       |<br/><br/><br/><br/>|<br/><br/><br/><br/>|<br/><br/>✅<br/><br/>|
 
 ### Pull request
 _push actions, plus_
@@ -20,4 +20,4 @@ _push actions, plus_
 _push and pull request actions, plus_
 |  |MacOS 10.9+ x86_64|Windows 64-bit|Linux (manylinux)|
 |-:| :--------------: | :----------: | :-------------: |
-|**build/publish wheel** _<br/>py36<br/>py37<br/>py38_          |<br/>🚧<br/>🚧<br/>🚧|<br/>🚧<br/>🚧<br/>🚧|<br/>🚧<br/>🚧<br/>🚧|
+|**build/publish wheel** _<br/>py36<br/>py37<br/>py38<br/>py39_          |<br/>✅<br/>✅<br/>✅<br/>✅|<br/>✅<br/>✅<br/>✅<br/>✅|<br/>✅<br/>✅<br/>✅<br/>✅|
